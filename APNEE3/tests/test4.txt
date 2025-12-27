@@ -1,0 +1,6 @@
+{
+  "nom": "TOTO",
+  "age": 21,
+  "ville": "Roche-sur-foron",
+  "passe-temps": ["coder", "reviser l'algorithmique"]
+} 
